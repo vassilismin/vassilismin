@@ -9,7 +9,7 @@ My work focuses on applying **AI and computational modeling** to chemistry, toxi
 - Developer of **[jaqpotpy](https://github.com/ntua-unit-of-control-and-informatics/jaqpotpy)**, a Python package for building, packaging (ONNX), and deploying ML models on the **Jaqpot platform**.  
 - Experience with **Physics-Informed Neural Networks (PINNs)** for parameter estimation in kinetic and PBK models.  
 - Developed **QSAR models** using classical machine learning methods to predict properties of potentially toxic substances.  
-- Background in **physiologically based kinetic (PBK) modeling** for nanoparticles.  
+- Background in **physiologically based kinetic (PBK) modeling** for nanoparticles, PFAS and other chemical substances.  
 
 ---
 
